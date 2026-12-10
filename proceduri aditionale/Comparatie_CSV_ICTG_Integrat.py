@@ -20,7 +20,7 @@ def ext_din_parametri(cfg: dict) -> str:
 
 def gaseste_ultimul_fisier(folder: Path, pattern: str, ext: str) -> Path | None:
     """
-    Trova il file più "recente" in base al nome (ordinamento lessicografico)
+    Trova il file più "recente" in base al nome  (ordinamento lessicografico)
     nella cartella `folder` che contiene `pattern` e termina con `ext`.
     """
     if not folder.is_dir():

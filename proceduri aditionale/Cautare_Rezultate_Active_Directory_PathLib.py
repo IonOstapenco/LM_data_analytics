@@ -12,6 +12,8 @@ import os # metodologie putin mai veche
 
 # ----=-=-=-=-===-=-=-=-=-=-==-===------------------------============
 # Cautam informatii AD pe grup VDI_USER_VOLTERRA_026_MT
+# cautam info pe AD pe samaccountname YAE1189
+# cautam info despre Dell'Omo Guido  ---> AQ00362
 # ----=-=-=-=-===-=-=-=-=-=-==-===------------------------============
 
 # ==========================================================
@@ -29,10 +31,14 @@ Report_dir = parametri["Report_dir"] # --> Report_202608
 csv_delimiter = parametri["Separa_car"] # --> separator |
 
 # valoare cautata
-search_value = "VDI_USER_VOLTERRA_026_MT"
+#search_value = "VDI_USER_VOLTERRA_026_MT"
+#search_value = "YAE1189"
+#search_value = "Palmerini Nadia"
+search_value = "CLAUDIO CELESTI"
 
 #fisier cautat, numele fisierului
 csv_pattern = parametri["AD-usersAndGroupsResult"]
+#csv_pattern = parametri["AD-userResult"]
 
 #patternuri la mapa/mapele in care se va cauta
 AD_CED_Pattern = parametri["AD_CED_Pattern"] # --> "Active Directory Results - CED"
@@ -56,12 +62,17 @@ ad_ced_folders = parametri["AD_CED_Pattern"] # --> "Active Directory Results - C
 
 output_file = ( # --> varianta veche Pathlib
     base_folder
-    / "Rezultate_cautare_VDI_USER_VOLTERRA_026_MT.csv"
+    #/ "Rezultate_cautare_VDI_USER_VOLTERRA_026_MT.csv"
+    / "rezultate cautare CLAUDIO CELESTI in AD-usersAndGroupsResult.csv"
+    
+
 )
 
 
 # --> varianta mai noua Pathlib
-output_file = Path(base_folder)/"Rezultate_cautare_VDI_USER_VOLTERRA_026_MT.csv"
+#output_file = Path(base_folder)/"Rezultate_cautare_VDI_USER_VOLTERRA_026_MT.csv"
+#output_file = Path(base_folder)/"rezultate cautare YAE1189 AD-userAndGroupsResult.csv"
+output_file = Path(base_folder)/"rezultate cautare CLAUDIO CELESTI AD-userAndGroupsResult.csv"
 '''
 
 output_file = os.path.join(
