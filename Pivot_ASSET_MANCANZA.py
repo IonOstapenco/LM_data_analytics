@@ -126,18 +126,7 @@ WHERE
 GROUP BY ruolo;
 """
 
-# varianta mai veche , care ar trebui sa lucreze, dar nu lucreaza
-"""
-t1_OLD = (
-    df[df['ruolo'].isna()]
-    .groupby('ruolo')['nomeci']
-    .count()
-    .reset_index(name='COUNT_nomeci')
-)
-# varianta noua care arata mai corect 
-#t1 = df[df['ruolo'].isna() | (df['ruolo'].str.strip() == '')] # --> parca tot socoate
 
-"""
 t1_OK_OLD = (
     df[df['Ruolo'].isna()] # -- > mai pun si alte conditii la WHERE
     .groupby('Ruolo', dropna=False)['Nome CI']

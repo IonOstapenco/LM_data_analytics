@@ -1,5 +1,8 @@
 # Python Classi dati della tabella JBOSS
-
+'''
+la procedura consolida le informazioni Hardware e Software dei server Red Hat associati a JBoss, 
+preparando i dati per le successive attività di analisi e License Management.
+'''
 #from sys import exit
 import csv
 import Common as cm

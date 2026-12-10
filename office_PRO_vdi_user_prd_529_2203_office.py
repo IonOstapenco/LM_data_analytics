@@ -84,7 +84,7 @@ base_folder = (
 # -============================================================================
 output_file = (
     base_folder /
-    "vdi_user_prd_529_2203_office.xlsx"
+    "office_pro_plus_vdi_user_prd_529_2203_office.xlsx"
 )
 
 
